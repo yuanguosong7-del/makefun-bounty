@@ -1,6 +1,2 @@
-# makefun-bounty main entry
-def main():
-    print("bounty solution entry")
-
-if __name__ == "__main__":
-    main()
+EXCUSE="My keys did not get lost; they locked themselves inside to guard the house from the inside, and now they refuse to negotiate without snacks."
+print(EXCUSE)
